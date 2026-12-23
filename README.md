@@ -73,3 +73,4 @@ If the entry point has another name, replace `main.py` with the actual filename.
 ![systeme_aes](screenshots/encryption-example.png)
 
 ![systeme_aes](decryption-example.png)
+screenshots/encryption-example.PNG
