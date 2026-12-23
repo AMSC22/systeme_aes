@@ -68,8 +68,8 @@ If the entry point has another name, replace `main.py` with the actual filename.
 
 ## Application Preview
 
-![systeme_aes](screenshots/aes-interface.png)
+![systeme_aes](./screenshots/aes-interface.png)
 
-![systeme_aes](screenshots/encryption-example.png)
+![systeme_aes](./screenshots/encryption-example.png)
 
-![systeme_aes](screenshots/decryption-example.png)
+![systeme_aes](./screenshots/decryption-example.png)
